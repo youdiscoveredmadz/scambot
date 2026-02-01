@@ -1,0 +1,2 @@
+# scambot
+my database
